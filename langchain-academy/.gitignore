@@ -1,0 +1,22 @@
+C:\Users\abhin\OneDrive\Desktop\Code\langgraph\langchain-academy\.env
+
+# Ignore all .env files
+**/.env
+**/.env.*
+
+# Optional: Ignore Python cache, virtualenvs, etc.
+__pycache__/
+*.py[cod]
+.env/
+*.env
+*.venv/
+.venv/
+.envrc
+
+
+C:\Users\abhin\OneDrive\Desktop\Code\langgraph\langchain-academy\lc-academy-env
+
+
+
+C:\Users\abhin\OneDrive\Desktop\Code\langgraph\langchain-academy\.devcontainer
+
